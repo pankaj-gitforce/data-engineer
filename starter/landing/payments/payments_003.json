@@ -1,0 +1,3606 @@
+{
+ "captured_at": "2026-10-01T01:00:00Z",
+ "next_cursor": "2026-07-25T08:41:00Z",
+ "data": [
+  {
+   "payment_id": "P000781",
+   "hire_id": "H000675",
+   "kind": "payment",
+   "amount": 1652000,
+   "status": "settled",
+   "paid_at": "2026-07-17T12:09:00Z",
+   "updated_at": "2026-07-17T12:09:00Z"
+  },
+  {
+   "payment_id": "P000766",
+   "hire_id": "H000660",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-17T12:13:00Z",
+   "updated_at": "2026-07-17T12:13:00Z"
+  },
+  {
+   "payment_id": "P000754",
+   "hire_id": "H000556",
+   "kind": "refund",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-17T13:12:00Z",
+   "updated_at": "2026-07-17T13:12:00Z"
+  },
+  {
+   "payment_id": "P000803",
+   "hire_id": "H000697",
+   "kind": "payment",
+   "amount": 778800,
+   "status": "settled",
+   "paid_at": "2026-07-17T13:14:00Z",
+   "updated_at": "2026-07-17T13:14:00Z"
+  },
+  {
+   "payment_id": "P000796",
+   "hire_id": "H000690",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-17T13:22:00Z",
+   "updated_at": "2026-07-17T13:22:00Z"
+  },
+  {
+   "payment_id": "P000819",
+   "hire_id": "H000709",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-18T02:36:00Z",
+   "updated_at": "2026-07-18T02:36:00Z"
+  },
+  {
+   "payment_id": "P000832",
+   "hire_id": "H000722",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-18T02:38:00Z",
+   "updated_at": "2026-07-18T02:38:00Z"
+  },
+  {
+   "payment_id": "P000811",
+   "hire_id": "H000702",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-18T02:41:00Z",
+   "updated_at": "2026-07-18T02:41:00Z"
+  },
+  {
+   "payment_id": "P000820",
+   "hire_id": "H000710",
+   "kind": "payment",
+   "amount": 206500,
+   "status": "settled",
+   "paid_at": "2026-07-18T02:49:00Z",
+   "updated_at": "2026-07-18T02:49:00Z"
+  },
+  {
+   "payment_id": "P000846",
+   "hire_id": "H000736",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-18T03:00:00Z",
+   "updated_at": "2026-07-18T03:00:00Z"
+  },
+  {
+   "payment_id": "P000818",
+   "hire_id": "H000708",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-18T03:38:00Z",
+   "updated_at": "2026-07-18T03:38:00Z"
+  },
+  {
+   "payment_id": "P000813",
+   "hire_id": "H000704",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-18T03:59:00Z",
+   "updated_at": "2026-07-18T03:59:00Z"
+  },
+  {
+   "payment_id": "P000838",
+   "hire_id": "H000728",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-18T04:09:00Z",
+   "updated_at": "2026-07-18T04:09:00Z"
+  },
+  {
+   "payment_id": "P000823",
+   "hire_id": "H000713",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-18T04:17:00Z",
+   "updated_at": "2026-07-18T04:17:00Z"
+  },
+  {
+   "payment_id": "P000807",
+   "hire_id": "H000531",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-18T04:20:00Z",
+   "updated_at": "2026-07-18T04:20:00Z"
+  },
+  {
+   "payment_id": "P000851",
+   "hire_id": "H000741",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-18T04:38:00Z",
+   "updated_at": "2026-07-18T04:38:00Z"
+  },
+  {
+   "payment_id": "P000824",
+   "hire_id": "H000714",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-18T04:50:00Z",
+   "updated_at": "2026-07-18T04:50:00Z"
+  },
+  {
+   "payment_id": "P000830",
+   "hire_id": "H000720",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-18T05:21:00Z",
+   "updated_at": "2026-07-18T05:21:00Z"
+  },
+  {
+   "payment_id": "P000822",
+   "hire_id": "H000712",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-18T05:50:00Z",
+   "updated_at": "2026-07-18T05:50:00Z"
+  },
+  {
+   "payment_id": "P000806",
+   "hire_id": "H000486",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-18T05:52:00Z",
+   "updated_at": "2026-07-18T05:52:00Z"
+  },
+  {
+   "payment_id": "P000810",
+   "hire_id": "H000701",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-18T06:02:00Z",
+   "updated_at": "2026-07-18T06:02:00Z"
+  },
+  {
+   "payment_id": "P000826",
+   "hire_id": "H000716",
+   "kind": "payment",
+   "amount": 1298000,
+   "status": "settled",
+   "paid_at": "2026-07-18T06:23:00Z",
+   "updated_at": "2026-07-18T06:23:00Z"
+  },
+  {
+   "payment_id": "P000812",
+   "hire_id": "H000703",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-18T06:40:00Z",
+   "updated_at": "2026-07-18T06:40:00Z"
+  },
+  {
+   "payment_id": "P000836",
+   "hire_id": "H000726",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-18T06:47:00Z",
+   "updated_at": "2026-07-18T06:47:00Z"
+  },
+  {
+   "payment_id": "P000850",
+   "hire_id": "H000740",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-18T06:49:00Z",
+   "updated_at": "2026-07-18T06:49:00Z"
+  },
+  {
+   "payment_id": "P000854",
+   "hire_id": "H000744",
+   "kind": "payment",
+   "amount": 236000,
+   "status": "settled",
+   "paid_at": "2026-07-18T07:00:00Z",
+   "updated_at": "2026-07-18T07:00:00Z"
+  },
+  {
+   "payment_id": "P000834",
+   "hire_id": "H000724",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-18T07:33:00Z",
+   "updated_at": "2026-07-18T07:33:00Z"
+  },
+  {
+   "payment_id": "P000808",
+   "hire_id": "H000632",
+   "kind": "refund",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-18T07:58:00Z",
+   "updated_at": "2026-07-18T07:58:00Z"
+  },
+  {
+   "payment_id": "P000837",
+   "hire_id": "H000727",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-18T07:58:00Z",
+   "updated_at": "2026-07-18T07:58:00Z"
+  },
+  {
+   "payment_id": "P000847",
+   "hire_id": "H000737",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-18T08:35:00Z",
+   "updated_at": "2026-07-18T08:35:00Z"
+  },
+  {
+   "payment_id": "P000825",
+   "hire_id": "H000715",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-18T08:48:00Z",
+   "updated_at": "2026-07-18T08:48:00Z"
+  },
+  {
+   "payment_id": "P000821",
+   "hire_id": "H000711",
+   "kind": "payment",
+   "amount": 354000,
+   "status": "settled",
+   "paid_at": "2026-07-18T08:50:00Z",
+   "updated_at": "2026-07-18T08:50:00Z"
+  },
+  {
+   "payment_id": "P000843",
+   "hire_id": "H000733",
+   "kind": "payment",
+   "amount": 2312800,
+   "status": "settled",
+   "paid_at": "2026-07-18T09:25:00Z",
+   "updated_at": "2026-07-18T09:25:00Z"
+  },
+  {
+   "payment_id": "P000833",
+   "hire_id": "H000723",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-18T09:29:00Z",
+   "updated_at": "2026-07-18T09:29:00Z"
+  },
+  {
+   "payment_id": "P000828",
+   "hire_id": "H000718",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-18T09:52:00Z",
+   "updated_at": "2026-07-18T09:52:00Z"
+  },
+  {
+   "payment_id": "P000848",
+   "hire_id": "H000738",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-18T10:15:00Z",
+   "updated_at": "2026-07-18T10:15:00Z"
+  },
+  {
+   "payment_id": "P000853",
+   "hire_id": "H000743",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-18T10:20:00Z",
+   "updated_at": "2026-07-18T10:20:00Z"
+  },
+  {
+   "payment_id": "P000839",
+   "hire_id": "H000729",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-18T10:23:00Z",
+   "updated_at": "2026-07-18T10:23:00Z"
+  },
+  {
+   "payment_id": "P000842",
+   "hire_id": "H000732",
+   "kind": "payment",
+   "amount": 295000,
+   "status": "settled",
+   "paid_at": "2026-07-18T10:41:00Z",
+   "updated_at": "2026-07-18T10:41:00Z"
+  },
+  {
+   "payment_id": "P000814",
+   "hire_id": "H000705",
+   "kind": "payment",
+   "amount": 1817200,
+   "status": "settled",
+   "paid_at": "2026-07-18T11:17:00Z",
+   "updated_at": "2026-07-18T11:17:00Z"
+  },
+  {
+   "payment_id": "P000835",
+   "hire_id": "H000725",
+   "kind": "payment",
+   "amount": 2312800,
+   "status": "settled",
+   "paid_at": "2026-07-18T11:20:00Z",
+   "updated_at": "2026-07-18T11:20:00Z"
+  },
+  {
+   "payment_id": "P000849",
+   "hire_id": "H000739",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-18T11:21:00Z",
+   "updated_at": "2026-07-18T11:21:00Z"
+  },
+  {
+   "payment_id": "P000816",
+   "hire_id": "H000707",
+   "kind": "payment",
+   "amount": 531000,
+   "status": "settled",
+   "paid_at": "2026-07-18T11:24:00Z",
+   "updated_at": "2026-07-18T11:24:00Z"
+  },
+  {
+   "payment_id": "P000844",
+   "hire_id": "H000734",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-18T11:25:00Z",
+   "updated_at": "2026-07-18T11:25:00Z"
+  },
+  {
+   "payment_id": "P000841",
+   "hire_id": "H000731",
+   "kind": "payment",
+   "amount": 637200,
+   "status": "settled",
+   "paid_at": "2026-07-18T11:48:00Z",
+   "updated_at": "2026-07-18T11:48:00Z"
+  },
+  {
+   "payment_id": "P000840",
+   "hire_id": "H000730",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-18T11:59:00Z",
+   "updated_at": "2026-07-18T11:59:00Z"
+  },
+  {
+   "payment_id": "P000817",
+   "hire_id": "H000707",
+   "kind": "refund",
+   "amount": 531000,
+   "status": "settled",
+   "paid_at": "2026-07-18T12:01:00Z",
+   "updated_at": "2026-07-18T12:01:00Z"
+  },
+  {
+   "payment_id": "P000809",
+   "hire_id": "H000700",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-18T12:02:00Z",
+   "updated_at": "2026-07-18T12:02:00Z"
+  },
+  {
+   "payment_id": "P000852",
+   "hire_id": "H000742",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-18T12:15:00Z",
+   "updated_at": "2026-07-18T12:15:00Z"
+  },
+  {
+   "payment_id": "P000845",
+   "hire_id": "H000735",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-18T12:19:00Z",
+   "updated_at": "2026-07-18T12:19:00Z"
+  },
+  {
+   "payment_id": "P000829",
+   "hire_id": "H000719",
+   "kind": "payment",
+   "amount": 991200,
+   "status": "settled",
+   "paid_at": "2026-07-18T12:47:00Z",
+   "updated_at": "2026-07-18T12:47:00Z"
+  },
+  {
+   "payment_id": "P000827",
+   "hire_id": "H000717",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-18T12:55:00Z",
+   "updated_at": "2026-07-18T12:55:00Z"
+  },
+  {
+   "payment_id": "P000831",
+   "hire_id": "H000721",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-18T13:15:00Z",
+   "updated_at": "2026-07-18T13:15:00Z"
+  },
+  {
+   "payment_id": "P000815",
+   "hire_id": "H000706",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-18T13:21:00Z",
+   "updated_at": "2026-07-18T13:21:00Z"
+  },
+  {
+   "payment_id": "P000875",
+   "hire_id": "H000755",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-19T02:39:00Z",
+   "updated_at": "2026-07-19T02:39:00Z"
+  },
+  {
+   "payment_id": "P000868",
+   "hire_id": "H000747",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-19T02:50:00Z",
+   "updated_at": "2026-07-19T02:50:00Z"
+  },
+  {
+   "payment_id": "P000882",
+   "hire_id": "H000761",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "failed",
+   "paid_at": "2026-07-19T03:07:00Z",
+   "updated_at": "2026-07-19T03:07:00Z"
+  },
+  {
+   "payment_id": "P000883",
+   "hire_id": "H000761",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-19T03:13:00Z",
+   "updated_at": "2026-07-19T03:13:00Z"
+  },
+  {
+   "payment_id": "P000876",
+   "hire_id": "H000755",
+   "kind": "refund",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-19T03:18:00Z",
+   "updated_at": "2026-07-19T03:18:00Z"
+  },
+  {
+   "payment_id": "P000889",
+   "hire_id": "H000767",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "failed",
+   "paid_at": "2026-07-19T03:26:00Z",
+   "updated_at": "2026-07-19T03:26:00Z"
+  },
+  {
+   "payment_id": "P000890",
+   "hire_id": "H000767",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-19T03:32:00Z",
+   "updated_at": "2026-07-19T03:32:00Z"
+  },
+  {
+   "payment_id": "P000891",
+   "hire_id": "H000768",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-19T03:36:00Z",
+   "updated_at": "2026-07-19T03:36:00Z"
+  },
+  {
+   "payment_id": "P000887",
+   "hire_id": "H000765",
+   "kind": "payment",
+   "amount": 908600,
+   "status": "settled",
+   "paid_at": "2026-07-19T04:00:00Z",
+   "updated_at": "2026-07-19T04:00:00Z"
+  },
+  {
+   "payment_id": "P000897",
+   "hire_id": "H000774",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-19T04:01:00Z",
+   "updated_at": "2026-07-19T04:01:00Z"
+  },
+  {
+   "payment_id": "P000878",
+   "hire_id": "H000757",
+   "kind": "payment",
+   "amount": 743400,
+   "status": "settled",
+   "paid_at": "2026-07-19T04:09:00Z",
+   "updated_at": "2026-07-19T04:09:00Z"
+  },
+  {
+   "payment_id": "P000885",
+   "hire_id": "H000763",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-19T04:13:00Z",
+   "updated_at": "2026-07-19T04:13:00Z"
+  },
+  {
+   "payment_id": "P000861",
+   "hire_id": "H000523",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-19T04:35:00Z",
+   "updated_at": "2026-07-19T04:35:00Z"
+  },
+  {
+   "payment_id": "P000874",
+   "hire_id": "H000754",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-19T05:10:00Z",
+   "updated_at": "2026-07-19T05:10:00Z"
+  },
+  {
+   "payment_id": "P000886",
+   "hire_id": "H000764",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-19T05:19:00Z",
+   "updated_at": "2026-07-19T05:19:00Z"
+  },
+  {
+   "payment_id": "P000896",
+   "hire_id": "H000773",
+   "kind": "payment",
+   "amount": 236000,
+   "status": "settled",
+   "paid_at": "2026-07-19T05:52:00Z",
+   "updated_at": "2026-07-19T05:52:00Z"
+  },
+  {
+   "payment_id": "P000877",
+   "hire_id": "H000756",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-19T06:43:00Z",
+   "updated_at": "2026-07-19T06:43:00Z"
+  },
+  {
+   "payment_id": "P000855",
+   "hire_id": "H000132",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-19T06:52:00Z",
+   "updated_at": "2026-07-19T06:52:00Z"
+  },
+  {
+   "payment_id": "P000871",
+   "hire_id": "H000751",
+   "kind": "payment",
+   "amount": 637200,
+   "status": "settled",
+   "paid_at": "2026-07-19T07:21:00Z",
+   "updated_at": "2026-07-19T07:21:00Z"
+  },
+  {
+   "payment_id": "P000894",
+   "hire_id": "H000771",
+   "kind": "payment",
+   "amount": 289100,
+   "status": "settled",
+   "paid_at": "2026-07-19T07:30:00Z",
+   "updated_at": "2026-07-19T07:30:00Z"
+  },
+  {
+   "payment_id": "P000870",
+   "hire_id": "H000750",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-19T07:38:00Z",
+   "updated_at": "2026-07-19T07:38:00Z"
+  },
+  {
+   "payment_id": "P000888",
+   "hire_id": "H000766",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-19T08:04:00Z",
+   "updated_at": "2026-07-19T08:04:00Z"
+  },
+  {
+   "payment_id": "P000873",
+   "hire_id": "H000753",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-19T08:23:00Z",
+   "updated_at": "2026-07-19T08:23:00Z"
+  },
+  {
+   "payment_id": "P000866",
+   "hire_id": "H000745",
+   "kind": "payment",
+   "amount": 1817200,
+   "status": "settled",
+   "paid_at": "2026-07-19T08:25:00Z",
+   "updated_at": "2026-07-19T08:25:00Z"
+  },
+  {
+   "payment_id": "P000884",
+   "hire_id": "H000762",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-19T08:45:00Z",
+   "updated_at": "2026-07-19T08:45:00Z"
+  },
+  {
+   "payment_id": "P000859",
+   "hire_id": "H000484",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-19T09:06:00Z",
+   "updated_at": "2026-07-19T09:06:00Z"
+  },
+  {
+   "payment_id": "P000864",
+   "hire_id": "H000652",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-19T09:08:00Z",
+   "updated_at": "2026-07-19T09:08:00Z"
+  },
+  {
+   "payment_id": "P000856",
+   "hire_id": "H000393",
+   "kind": "refund",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-19T09:27:00Z",
+   "updated_at": "2026-07-19T09:27:00Z"
+  },
+  {
+   "payment_id": "P000881",
+   "hire_id": "H000760",
+   "kind": "payment",
+   "amount": 424800,
+   "status": "settled",
+   "paid_at": "2026-07-19T09:47:00Z",
+   "updated_at": "2026-07-19T09:47:00Z"
+  },
+  {
+   "payment_id": "P000865",
+   "hire_id": "H000688",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-19T09:57:00Z",
+   "updated_at": "2026-07-19T09:57:00Z"
+  },
+  {
+   "payment_id": "P000867",
+   "hire_id": "H000746",
+   "kind": "payment",
+   "amount": 424800,
+   "status": "settled",
+   "paid_at": "2026-07-19T09:59:00Z",
+   "updated_at": "2026-07-19T09:59:00Z"
+  },
+  {
+   "payment_id": "P000892",
+   "hire_id": "H000769",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-19T10:05:00Z",
+   "updated_at": "2026-07-19T10:05:00Z"
+  },
+  {
+   "payment_id": "P000857",
+   "hire_id": "H000465",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-19T10:13:00Z",
+   "updated_at": "2026-07-19T10:13:00Z"
+  },
+  {
+   "payment_id": "P000862",
+   "hire_id": "H000561",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-19T10:52:00Z",
+   "updated_at": "2026-07-19T10:52:00Z"
+  },
+  {
+   "payment_id": "P000863",
+   "hire_id": "H000630",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-19T11:10:00Z",
+   "updated_at": "2026-07-19T11:10:00Z"
+  },
+  {
+   "payment_id": "P000860",
+   "hire_id": "H000509",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-19T11:11:00Z",
+   "updated_at": "2026-07-19T11:11:00Z"
+  },
+  {
+   "payment_id": "P000880",
+   "hire_id": "H000759",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-19T11:27:00Z",
+   "updated_at": "2026-07-19T11:27:00Z"
+  },
+  {
+   "payment_id": "P000893",
+   "hire_id": "H000770",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-19T11:31:00Z",
+   "updated_at": "2026-07-19T11:31:00Z"
+  },
+  {
+   "payment_id": "P000879",
+   "hire_id": "H000758",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-19T11:42:00Z",
+   "updated_at": "2026-07-19T11:42:00Z"
+  },
+  {
+   "payment_id": "P000858",
+   "hire_id": "H000483",
+   "kind": "refund",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-19T11:49:00Z",
+   "updated_at": "2026-07-19T11:49:00Z"
+  },
+  {
+   "payment_id": "P000895",
+   "hire_id": "H000772",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-19T12:00:00Z",
+   "updated_at": "2026-07-19T12:00:00Z"
+  },
+  {
+   "payment_id": "P000869",
+   "hire_id": "H000749",
+   "kind": "payment",
+   "amount": 519200,
+   "status": "settled",
+   "paid_at": "2026-07-19T12:34:00Z",
+   "updated_at": "2026-07-19T12:34:00Z"
+  },
+  {
+   "payment_id": "P000872",
+   "hire_id": "H000752",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-19T13:10:00Z",
+   "updated_at": "2026-07-19T13:10:00Z"
+  },
+  {
+   "payment_id": "P000942",
+   "hire_id": "H000811",
+   "kind": "payment",
+   "amount": 778800,
+   "status": "settled",
+   "paid_at": "2026-07-20T02:45:00Z",
+   "updated_at": "2026-07-20T02:45:00Z"
+  },
+  {
+   "payment_id": "P000912",
+   "hire_id": "H000782",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-20T03:06:00Z",
+   "updated_at": "2026-07-20T03:06:00Z"
+  },
+  {
+   "payment_id": "P000905",
+   "hire_id": "H000775",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-20T03:18:00Z",
+   "updated_at": "2026-07-20T03:18:00Z"
+  },
+  {
+   "payment_id": "P000908",
+   "hire_id": "H000778",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-20T03:28:00Z",
+   "updated_at": "2026-07-20T03:28:00Z"
+  },
+  {
+   "payment_id": "P000903",
+   "hire_id": "H000622",
+   "kind": "refund",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-20T03:38:00Z",
+   "updated_at": "2026-07-20T03:38:00Z"
+  },
+  {
+   "payment_id": "P000946",
+   "hire_id": "H000815",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-20T03:45:00Z",
+   "updated_at": "2026-07-20T03:45:00Z"
+  },
+  {
+   "payment_id": "P000936",
+   "hire_id": "H000805",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-20T03:55:00Z",
+   "updated_at": "2026-07-20T03:55:00Z"
+  },
+  {
+   "payment_id": "P000906",
+   "hire_id": "H000776",
+   "kind": "payment",
+   "amount": 778800,
+   "status": "settled",
+   "paid_at": "2026-07-20T04:21:00Z",
+   "updated_at": "2026-07-20T04:21:00Z"
+  },
+  {
+   "payment_id": "P000901",
+   "hire_id": "H000550",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-20T04:32:00Z",
+   "updated_at": "2026-07-20T04:32:00Z"
+  },
+  {
+   "payment_id": "P000920",
+   "hire_id": "H000790",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-20T04:34:00Z",
+   "updated_at": "2026-07-20T04:34:00Z"
+  },
+  {
+   "payment_id": "P000941",
+   "hire_id": "H000810",
+   "kind": "payment",
+   "amount": 908600,
+   "status": "settled",
+   "paid_at": "2026-07-20T04:36:00Z",
+   "updated_at": "2026-07-20T04:36:00Z"
+  },
+  {
+   "payment_id": "P000911",
+   "hire_id": "H000781",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-20T04:44:00Z",
+   "updated_at": "2026-07-20T04:44:00Z"
+  },
+  {
+   "payment_id": "P000907",
+   "hire_id": "H000777",
+   "kind": "payment",
+   "amount": 1298000,
+   "status": "settled",
+   "paid_at": "2026-07-20T04:47:00Z",
+   "updated_at": "2026-07-20T04:47:00Z"
+  },
+  {
+   "payment_id": "P000900",
+   "hire_id": "H000534",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-20T05:19:00Z",
+   "updated_at": "2026-07-20T05:19:00Z"
+  },
+  {
+   "payment_id": "P000919",
+   "hire_id": "H000789",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-20T05:28:00Z",
+   "updated_at": "2026-07-20T05:28:00Z"
+  },
+  {
+   "payment_id": "P000924",
+   "hire_id": "H000794",
+   "kind": "payment",
+   "amount": 354000,
+   "status": "settled",
+   "paid_at": "2026-07-20T05:28:00Z",
+   "updated_at": "2026-07-20T05:28:00Z"
+  },
+  {
+   "payment_id": "P000904",
+   "hire_id": "H000661",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-20T06:24:00Z",
+   "updated_at": "2026-07-20T06:24:00Z"
+  },
+  {
+   "payment_id": "P000836",
+   "hire_id": "H000726",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "reversed",
+   "paid_at": "2026-07-18T06:47:00Z",
+   "updated_at": "2026-07-20T06:47:00Z"
+  },
+  {
+   "payment_id": "P000898",
+   "hire_id": "H000466",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-20T06:57:00Z",
+   "updated_at": "2026-07-20T06:57:00Z"
+  },
+  {
+   "payment_id": "P000937",
+   "hire_id": "H000806",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-20T07:14:00Z",
+   "updated_at": "2026-07-20T07:14:00Z"
+  },
+  {
+   "payment_id": "P000940",
+   "hire_id": "H000809",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-20T07:22:00Z",
+   "updated_at": "2026-07-20T07:22:00Z"
+  },
+  {
+   "payment_id": "P000930",
+   "hire_id": "H000799",
+   "kind": "payment",
+   "amount": 1298000,
+   "status": "settled",
+   "paid_at": "2026-07-20T07:34:00Z",
+   "updated_at": "2026-07-20T07:34:00Z"
+  },
+  {
+   "payment_id": "P000927",
+   "hire_id": "H000797",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-20T07:53:00Z",
+   "updated_at": "2026-07-20T07:53:00Z"
+  },
+  {
+   "payment_id": "P000925",
+   "hire_id": "H000795",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-20T07:59:00Z",
+   "updated_at": "2026-07-20T07:59:00Z"
+  },
+  {
+   "payment_id": "P000913",
+   "hire_id": "H000783",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-20T08:09:00Z",
+   "updated_at": "2026-07-20T08:09:00Z"
+  },
+  {
+   "payment_id": "P000938",
+   "hire_id": "H000807",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-20T08:09:00Z",
+   "updated_at": "2026-07-20T08:09:00Z"
+  },
+  {
+   "payment_id": "P000945",
+   "hire_id": "H000814",
+   "kind": "payment",
+   "amount": 908600,
+   "status": "settled",
+   "paid_at": "2026-07-20T08:17:00Z",
+   "updated_at": "2026-07-20T08:17:00Z"
+  },
+  {
+   "payment_id": "P000928",
+   "hire_id": "H000798",
+   "kind": "payment",
+   "amount": 778800,
+   "status": "settled",
+   "paid_at": "2026-07-20T08:29:00Z",
+   "updated_at": "2026-07-20T08:29:00Z"
+  },
+  {
+   "payment_id": "P000915",
+   "hire_id": "H000785",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-20T08:44:00Z",
+   "updated_at": "2026-07-20T08:44:00Z"
+  },
+  {
+   "payment_id": "P000932",
+   "hire_id": "H000801",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-20T08:56:00Z",
+   "updated_at": "2026-07-20T08:56:00Z"
+  },
+  {
+   "payment_id": "P000931",
+   "hire_id": "H000800",
+   "kind": "payment",
+   "amount": 519200,
+   "status": "settled",
+   "paid_at": "2026-07-20T09:01:00Z",
+   "updated_at": "2026-07-20T09:01:00Z"
+  },
+  {
+   "payment_id": "P000929",
+   "hire_id": "H000798",
+   "kind": "refund",
+   "amount": 778800,
+   "status": "settled",
+   "paid_at": "2026-07-20T09:11:00Z",
+   "updated_at": "2026-07-20T09:11:00Z"
+  },
+  {
+   "payment_id": "P000944",
+   "hire_id": "H000813",
+   "kind": "payment",
+   "amount": 289100,
+   "status": "settled",
+   "paid_at": "2026-07-20T09:18:00Z",
+   "updated_at": "2026-07-20T09:18:00Z"
+  },
+  {
+   "payment_id": "P000939",
+   "hire_id": "H000808",
+   "kind": "payment",
+   "amount": 991200,
+   "status": "settled",
+   "paid_at": "2026-07-20T09:42:00Z",
+   "updated_at": "2026-07-20T09:42:00Z"
+  },
+  {
+   "payment_id": "P000914",
+   "hire_id": "H000784",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:02:00Z",
+   "updated_at": "2026-07-20T10:02:00Z"
+  },
+  {
+   "payment_id": "P000917",
+   "hire_id": "H000787",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:03:00Z",
+   "updated_at": "2026-07-20T10:03:00Z"
+  },
+  {
+   "payment_id": "P000922",
+   "hire_id": "H000792",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:06:00Z",
+   "updated_at": "2026-07-20T10:06:00Z"
+  },
+  {
+   "payment_id": "P000921",
+   "hire_id": "H000791",
+   "kind": "payment",
+   "amount": 289100,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:17:00Z",
+   "updated_at": "2026-07-20T10:17:00Z"
+  },
+  {
+   "payment_id": "P000909",
+   "hire_id": "H000779",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:23:00Z",
+   "updated_at": "2026-07-20T10:23:00Z"
+  },
+  {
+   "payment_id": "P000923",
+   "hire_id": "H000793",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:23:00Z",
+   "updated_at": "2026-07-20T10:23:00Z"
+  },
+  {
+   "payment_id": "P000916",
+   "hire_id": "H000786",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:41:00Z",
+   "updated_at": "2026-07-20T10:41:00Z"
+  },
+  {
+   "payment_id": "P000935",
+   "hire_id": "H000804",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-20T10:57:00Z",
+   "updated_at": "2026-07-20T10:57:00Z"
+  },
+  {
+   "payment_id": "P000926",
+   "hire_id": "H000796",
+   "kind": "payment",
+   "amount": 991200,
+   "status": "settled",
+   "paid_at": "2026-07-20T11:51:00Z",
+   "updated_at": "2026-07-20T11:51:00Z"
+  },
+  {
+   "payment_id": "P000910",
+   "hire_id": "H000780",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-20T12:03:00Z",
+   "updated_at": "2026-07-20T12:03:00Z"
+  },
+  {
+   "payment_id": "P000902",
+   "hire_id": "H000596",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-20T12:29:00Z",
+   "updated_at": "2026-07-20T12:29:00Z"
+  },
+  {
+   "payment_id": "P000918",
+   "hire_id": "H000788",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-20T12:29:00Z",
+   "updated_at": "2026-07-20T12:29:00Z"
+  },
+  {
+   "payment_id": "P000933",
+   "hire_id": "H000802",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-20T13:00:00Z",
+   "updated_at": "2026-07-20T13:00:00Z"
+  },
+  {
+   "payment_id": "P000934",
+   "hire_id": "H000803",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-20T13:08:00Z",
+   "updated_at": "2026-07-20T13:08:00Z"
+  },
+  {
+   "payment_id": "P000943",
+   "hire_id": "H000812",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-20T13:08:00Z",
+   "updated_at": "2026-07-20T13:08:00Z"
+  },
+  {
+   "payment_id": "P000899",
+   "hire_id": "H000467",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-20T13:17:00Z",
+   "updated_at": "2026-07-20T13:17:00Z"
+  },
+  {
+   "payment_id": "P000962",
+   "hire_id": "H000822",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-21T02:43:00Z",
+   "updated_at": "2026-07-21T02:43:00Z"
+  },
+  {
+   "payment_id": "P000957",
+   "hire_id": "H000817",
+   "kind": "payment",
+   "amount": 1817200,
+   "status": "settled",
+   "paid_at": "2026-07-21T02:51:00Z",
+   "updated_at": "2026-07-21T02:51:00Z"
+  },
+  {
+   "payment_id": "P000994",
+   "hire_id": "H000852",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-21T03:23:00Z",
+   "updated_at": "2026-07-21T03:23:00Z"
+  },
+  {
+   "payment_id": "P000990",
+   "hire_id": "H000848",
+   "kind": "payment",
+   "amount": 908600,
+   "status": "settled",
+   "paid_at": "2026-07-21T03:50:00Z",
+   "updated_at": "2026-07-21T03:50:00Z"
+  },
+  {
+   "payment_id": "P000967",
+   "hire_id": "H000827",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-21T04:10:00Z",
+   "updated_at": "2026-07-21T04:10:00Z"
+  },
+  {
+   "payment_id": "P000986",
+   "hire_id": "H000845",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-21T04:14:00Z",
+   "updated_at": "2026-07-21T04:14:00Z"
+  },
+  {
+   "payment_id": "P000966",
+   "hire_id": "H000826",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-21T04:54:00Z",
+   "updated_at": "2026-07-21T04:54:00Z"
+  },
+  {
+   "payment_id": "P001002",
+   "hire_id": "H000861",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-21T05:17:00Z",
+   "updated_at": "2026-07-21T05:17:00Z"
+  },
+  {
+   "payment_id": "P000955",
+   "hire_id": "H000787",
+   "kind": "refund",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-21T05:32:00Z",
+   "updated_at": "2026-07-21T05:32:00Z"
+  },
+  {
+   "payment_id": "P001004",
+   "hire_id": "H000863",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-21T05:38:00Z",
+   "updated_at": "2026-07-21T05:38:00Z"
+  },
+  {
+   "payment_id": "P000984",
+   "hire_id": "H000843",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-21T05:43:00Z",
+   "updated_at": "2026-07-21T05:43:00Z"
+  },
+  {
+   "payment_id": "P000998",
+   "hire_id": "H000856",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-21T05:43:00Z",
+   "updated_at": "2026-07-21T05:43:00Z"
+  },
+  {
+   "payment_id": "P000954",
+   "hire_id": "H000659",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-21T05:55:00Z",
+   "updated_at": "2026-07-21T05:55:00Z"
+  },
+  {
+   "payment_id": "P000995",
+   "hire_id": "H000853",
+   "kind": "payment",
+   "amount": 1817200,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:00:00Z",
+   "updated_at": "2026-07-21T06:00:00Z"
+  },
+  {
+   "payment_id": "P000963",
+   "hire_id": "H000823",
+   "kind": "payment",
+   "amount": 1486800,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:13:00Z",
+   "updated_at": "2026-07-21T06:13:00Z"
+  },
+  {
+   "payment_id": "P000974",
+   "hire_id": "H000833",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:17:00Z",
+   "updated_at": "2026-07-21T06:17:00Z"
+  },
+  {
+   "payment_id": "P001006",
+   "hire_id": "H000865",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:23:00Z",
+   "updated_at": "2026-07-21T06:23:00Z"
+  },
+  {
+   "payment_id": "P000983",
+   "hire_id": "H000842",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:25:00Z",
+   "updated_at": "2026-07-21T06:25:00Z"
+  },
+  {
+   "payment_id": "P000996",
+   "hire_id": "H000854",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:25:00Z",
+   "updated_at": "2026-07-21T06:25:00Z"
+  },
+  {
+   "payment_id": "P001003",
+   "hire_id": "H000862",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:34:00Z",
+   "updated_at": "2026-07-21T06:34:00Z"
+  },
+  {
+   "payment_id": "P000978",
+   "hire_id": "H000837",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:46:00Z",
+   "updated_at": "2026-07-21T06:46:00Z"
+  },
+  {
+   "payment_id": "P001000",
+   "hire_id": "H000859",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:50:00Z",
+   "updated_at": "2026-07-21T06:50:00Z"
+  },
+  {
+   "payment_id": "P001001",
+   "hire_id": "H000860",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-21T06:53:00Z",
+   "updated_at": "2026-07-21T06:53:00Z"
+  },
+  {
+   "payment_id": "P000970",
+   "hire_id": "H000829",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-21T07:01:00Z",
+   "updated_at": "2026-07-21T07:01:00Z"
+  },
+  {
+   "payment_id": "P000947",
+   "hire_id": "H000292",
+   "kind": "refund",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-21T07:23:00Z",
+   "updated_at": "2026-07-21T07:23:00Z"
+  },
+  {
+   "payment_id": "P000999",
+   "hire_id": "H000858",
+   "kind": "payment",
+   "amount": 519200,
+   "status": "settled",
+   "paid_at": "2026-07-21T07:49:00Z",
+   "updated_at": "2026-07-21T07:49:00Z"
+  },
+  {
+   "payment_id": "P000997",
+   "hire_id": "H000855",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-21T07:58:00Z",
+   "updated_at": "2026-07-21T07:58:00Z"
+  },
+  {
+   "payment_id": "P000949",
+   "hire_id": "H000373",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-21T08:07:00Z",
+   "updated_at": "2026-07-21T08:07:00Z"
+  },
+  {
+   "payment_id": "P000977",
+   "hire_id": "H000836",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-21T08:07:00Z",
+   "updated_at": "2026-07-21T08:07:00Z"
+  },
+  {
+   "payment_id": "P001005",
+   "hire_id": "H000864",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-21T08:09:00Z",
+   "updated_at": "2026-07-21T08:09:00Z"
+  },
+  {
+   "payment_id": "P000951",
+   "hire_id": "H000597",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-21T08:16:00Z",
+   "updated_at": "2026-07-21T08:16:00Z"
+  },
+  {
+   "payment_id": "P000985",
+   "hire_id": "H000844",
+   "kind": "payment",
+   "amount": 908600,
+   "status": "settled",
+   "paid_at": "2026-07-21T08:36:00Z",
+   "updated_at": "2026-07-21T08:36:00Z"
+  },
+  {
+   "payment_id": "P000976",
+   "hire_id": "H000835",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-21T08:37:00Z",
+   "updated_at": "2026-07-21T08:37:00Z"
+  },
+  {
+   "payment_id": "P000960",
+   "hire_id": "H000820",
+   "kind": "payment",
+   "amount": 519200,
+   "status": "settled",
+   "paid_at": "2026-07-21T09:24:00Z",
+   "updated_at": "2026-07-21T09:24:00Z"
+  },
+  {
+   "payment_id": "P000993",
+   "hire_id": "H000851",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:15:00Z",
+   "updated_at": "2026-07-21T10:15:00Z"
+  },
+  {
+   "payment_id": "P000982",
+   "hire_id": "H000841",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:22:00Z",
+   "updated_at": "2026-07-21T10:22:00Z"
+  },
+  {
+   "payment_id": "P000964",
+   "hire_id": "H000824",
+   "kind": "payment",
+   "amount": 295000,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:32:00Z",
+   "updated_at": "2026-07-21T10:32:00Z"
+  },
+  {
+   "payment_id": "P000992",
+   "hire_id": "H000850",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:33:00Z",
+   "updated_at": "2026-07-21T10:33:00Z"
+  },
+  {
+   "payment_id": "P000979",
+   "hire_id": "H000838",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:40:00Z",
+   "updated_at": "2026-07-21T10:40:00Z"
+  },
+  {
+   "payment_id": "P000971",
+   "hire_id": "H000830",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:41:00Z",
+   "updated_at": "2026-07-21T10:41:00Z"
+  },
+  {
+   "payment_id": "P000981",
+   "hire_id": "H000840",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:54:00Z",
+   "updated_at": "2026-07-21T10:54:00Z"
+  },
+  {
+   "payment_id": "P000972",
+   "hire_id": "H000831",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-21T10:58:00Z",
+   "updated_at": "2026-07-21T10:58:00Z"
+  },
+  {
+   "payment_id": "P000956",
+   "hire_id": "H000816",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:01:00Z",
+   "updated_at": "2026-07-21T11:01:00Z"
+  },
+  {
+   "payment_id": "P000950",
+   "hire_id": "H000580",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:05:00Z",
+   "updated_at": "2026-07-21T11:05:00Z"
+  },
+  {
+   "payment_id": "P000959",
+   "hire_id": "H000819",
+   "kind": "payment",
+   "amount": 649000,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:11:00Z",
+   "updated_at": "2026-07-21T11:11:00Z"
+  },
+  {
+   "payment_id": "P000968",
+   "hire_id": "H000828",
+   "kind": "payment",
+   "amount": 295000,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:15:00Z",
+   "updated_at": "2026-07-21T11:15:00Z"
+  },
+  {
+   "payment_id": "P000975",
+   "hire_id": "H000834",
+   "kind": "payment",
+   "amount": 778800,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:20:00Z",
+   "updated_at": "2026-07-21T11:20:00Z"
+  },
+  {
+   "payment_id": "P000958",
+   "hire_id": "H000818",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:32:00Z",
+   "updated_at": "2026-07-21T11:32:00Z"
+  },
+  {
+   "payment_id": "P000991",
+   "hire_id": "H000849",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:33:00Z",
+   "updated_at": "2026-07-21T11:33:00Z"
+  },
+  {
+   "payment_id": "P000965",
+   "hire_id": "H000825",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:49:00Z",
+   "updated_at": "2026-07-21T11:49:00Z"
+  },
+  {
+   "payment_id": "P000969",
+   "hire_id": "H000828",
+   "kind": "refund",
+   "amount": 295000,
+   "status": "settled",
+   "paid_at": "2026-07-21T11:56:00Z",
+   "updated_at": "2026-07-21T11:56:00Z"
+  },
+  {
+   "payment_id": "P000953",
+   "hire_id": "H000653",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:00:00Z",
+   "updated_at": "2026-07-21T12:00:00Z"
+  },
+  {
+   "payment_id": "P000973",
+   "hire_id": "H000832",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:18:00Z",
+   "updated_at": "2026-07-21T12:18:00Z"
+  },
+  {
+   "payment_id": "P000987",
+   "hire_id": "H000846",
+   "kind": "payment",
+   "amount": 1652000,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:23:00Z",
+   "updated_at": "2026-07-21T12:23:00Z"
+  },
+  {
+   "payment_id": "P000980",
+   "hire_id": "H000839",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:29:00Z",
+   "updated_at": "2026-07-21T12:29:00Z"
+  },
+  {
+   "payment_id": "P000948",
+   "hire_id": "H000351",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:38:00Z",
+   "updated_at": "2026-07-21T12:38:00Z"
+  },
+  {
+   "payment_id": "P000961",
+   "hire_id": "H000821",
+   "kind": "payment",
+   "amount": 991200,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:38:00Z",
+   "updated_at": "2026-07-21T12:38:00Z"
+  },
+  {
+   "payment_id": "P000988",
+   "hire_id": "H000846",
+   "kind": "refund",
+   "amount": 1652000,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:46:00Z",
+   "updated_at": "2026-07-21T12:46:00Z"
+  },
+  {
+   "payment_id": "P000952",
+   "hire_id": "H000641",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-21T12:54:00Z",
+   "updated_at": "2026-07-21T12:54:00Z"
+  },
+  {
+   "payment_id": "P000989",
+   "hire_id": "H000847",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-21T13:28:00Z",
+   "updated_at": "2026-07-21T13:28:00Z"
+  },
+  {
+   "payment_id": "P001048",
+   "hire_id": "H000895",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-22T03:06:00Z",
+   "updated_at": "2026-07-22T03:06:00Z"
+  },
+  {
+   "payment_id": "P001019",
+   "hire_id": "H000866",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-22T03:10:00Z",
+   "updated_at": "2026-07-22T03:10:00Z"
+  },
+  {
+   "payment_id": "P001052",
+   "hire_id": "H000899",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-22T03:29:00Z",
+   "updated_at": "2026-07-22T03:29:00Z"
+  },
+  {
+   "payment_id": "P001051",
+   "hire_id": "H000898",
+   "kind": "payment",
+   "amount": 2312800,
+   "status": "settled",
+   "paid_at": "2026-07-22T03:39:00Z",
+   "updated_at": "2026-07-22T03:39:00Z"
+  },
+  {
+   "payment_id": "P001008",
+   "hire_id": "H000520",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-22T03:44:00Z",
+   "updated_at": "2026-07-22T03:44:00Z"
+  },
+  {
+   "payment_id": "P001031",
+   "hire_id": "H000878",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-22T03:45:00Z",
+   "updated_at": "2026-07-22T03:45:00Z"
+  },
+  {
+   "payment_id": "P001057",
+   "hire_id": "H000903",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-22T03:56:00Z",
+   "updated_at": "2026-07-22T03:56:00Z"
+  },
+  {
+   "payment_id": "P001028",
+   "hire_id": "H000875",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-22T04:08:00Z",
+   "updated_at": "2026-07-22T04:08:00Z"
+  },
+  {
+   "payment_id": "P001021",
+   "hire_id": "H000868",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-22T04:28:00Z",
+   "updated_at": "2026-07-22T04:28:00Z"
+  },
+  {
+   "payment_id": "P001018",
+   "hire_id": "H000843",
+   "kind": "refund",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-22T04:34:00Z",
+   "updated_at": "2026-07-22T04:34:00Z"
+  },
+  {
+   "payment_id": "P001040",
+   "hire_id": "H000887",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-22T04:45:00Z",
+   "updated_at": "2026-07-22T04:45:00Z"
+  },
+  {
+   "payment_id": "P001012",
+   "hire_id": "H000665",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-22T04:46:00Z",
+   "updated_at": "2026-07-22T04:46:00Z"
+  },
+  {
+   "payment_id": "P001047",
+   "hire_id": "H000894",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-22T05:09:00Z",
+   "updated_at": "2026-07-22T05:09:00Z"
+  },
+  {
+   "payment_id": "P001042",
+   "hire_id": "H000889",
+   "kind": "payment",
+   "amount": 519200,
+   "status": "settled",
+   "paid_at": "2026-07-22T05:13:00Z",
+   "updated_at": "2026-07-22T05:13:00Z"
+  },
+  {
+   "payment_id": "P001059",
+   "hire_id": "H000905",
+   "kind": "payment",
+   "amount": 1298000,
+   "status": "settled",
+   "paid_at": "2026-07-22T05:34:00Z",
+   "updated_at": "2026-07-22T05:34:00Z"
+  },
+  {
+   "payment_id": "P001035",
+   "hire_id": "H000882",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-22T05:39:00Z",
+   "updated_at": "2026-07-22T05:39:00Z"
+  },
+  {
+   "payment_id": "P001033",
+   "hire_id": "H000880",
+   "kind": "payment",
+   "amount": 778800,
+   "status": "settled",
+   "paid_at": "2026-07-22T05:55:00Z",
+   "updated_at": "2026-07-22T05:55:00Z"
+  },
+  {
+   "payment_id": "P001013",
+   "hire_id": "H000667",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-22T06:03:00Z",
+   "updated_at": "2026-07-22T06:03:00Z"
+  },
+  {
+   "payment_id": "P001056",
+   "hire_id": "H000902",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-22T06:03:00Z",
+   "updated_at": "2026-07-22T06:03:00Z"
+  },
+  {
+   "payment_id": "P001029",
+   "hire_id": "H000876",
+   "kind": "payment",
+   "amount": 519200,
+   "status": "settled",
+   "paid_at": "2026-07-22T06:19:00Z",
+   "updated_at": "2026-07-22T06:19:00Z"
+  },
+  {
+   "payment_id": "P001011",
+   "hire_id": "H000590",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-22T06:27:00Z",
+   "updated_at": "2026-07-22T06:27:00Z"
+  },
+  {
+   "payment_id": "P001044",
+   "hire_id": "H000891",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-22T06:30:00Z",
+   "updated_at": "2026-07-22T06:30:00Z"
+  },
+  {
+   "payment_id": "P001017",
+   "hire_id": "H000693",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-22T06:31:00Z",
+   "updated_at": "2026-07-22T06:31:00Z"
+  },
+  {
+   "payment_id": "P001014",
+   "hire_id": "H000678",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-22T06:53:00Z",
+   "updated_at": "2026-07-22T06:53:00Z"
+  },
+  {
+   "payment_id": "P001023",
+   "hire_id": "H000870",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-22T07:12:00Z",
+   "updated_at": "2026-07-22T07:12:00Z"
+  },
+  {
+   "payment_id": "P001045",
+   "hire_id": "H000892",
+   "kind": "payment",
+   "amount": 1298000,
+   "status": "settled",
+   "paid_at": "2026-07-22T07:15:00Z",
+   "updated_at": "2026-07-22T07:15:00Z"
+  },
+  {
+   "payment_id": "P001036",
+   "hire_id": "H000883",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-22T07:30:00Z",
+   "updated_at": "2026-07-22T07:30:00Z"
+  },
+  {
+   "payment_id": "P001034",
+   "hire_id": "H000881",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-22T07:34:00Z",
+   "updated_at": "2026-07-22T07:34:00Z"
+  },
+  {
+   "payment_id": "P001009",
+   "hire_id": "H000549",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-22T07:45:00Z",
+   "updated_at": "2026-07-22T07:45:00Z"
+  },
+  {
+   "payment_id": "P001054",
+   "hire_id": "H000901",
+   "kind": "payment",
+   "amount": 424800,
+   "status": "settled",
+   "paid_at": "2026-07-22T08:08:00Z",
+   "updated_at": "2026-07-22T08:08:00Z"
+  },
+  {
+   "payment_id": "P001039",
+   "hire_id": "H000886",
+   "kind": "payment",
+   "amount": 206500,
+   "status": "settled",
+   "paid_at": "2026-07-22T08:17:00Z",
+   "updated_at": "2026-07-22T08:17:00Z"
+  },
+  {
+   "payment_id": "P001043",
+   "hire_id": "H000890",
+   "kind": "payment",
+   "amount": 531000,
+   "status": "settled",
+   "paid_at": "2026-07-22T08:17:00Z",
+   "updated_at": "2026-07-22T08:17:00Z"
+  },
+  {
+   "payment_id": "P001037",
+   "hire_id": "H000884",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-22T08:31:00Z",
+   "updated_at": "2026-07-22T08:31:00Z"
+  },
+  {
+   "payment_id": "P001055",
+   "hire_id": "H000901",
+   "kind": "refund",
+   "amount": 424800,
+   "status": "settled",
+   "paid_at": "2026-07-22T08:50:00Z",
+   "updated_at": "2026-07-22T08:50:00Z"
+  },
+  {
+   "payment_id": "P001016",
+   "hire_id": "H000685",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-22T09:01:00Z",
+   "updated_at": "2026-07-22T09:01:00Z"
+  },
+  {
+   "payment_id": "P001058",
+   "hire_id": "H000904",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-22T09:07:00Z",
+   "updated_at": "2026-07-22T09:07:00Z"
+  },
+  {
+   "payment_id": "P001038",
+   "hire_id": "H000885",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-22T09:16:00Z",
+   "updated_at": "2026-07-22T09:16:00Z"
+  },
+  {
+   "payment_id": "P001032",
+   "hire_id": "H000879",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-22T09:32:00Z",
+   "updated_at": "2026-07-22T09:32:00Z"
+  },
+  {
+   "payment_id": "P001030",
+   "hire_id": "H000877",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-22T09:33:00Z",
+   "updated_at": "2026-07-22T09:33:00Z"
+  },
+  {
+   "payment_id": "P001046",
+   "hire_id": "H000893",
+   "kind": "payment",
+   "amount": 2312800,
+   "status": "settled",
+   "paid_at": "2026-07-22T09:44:00Z",
+   "updated_at": "2026-07-22T09:44:00Z"
+  },
+  {
+   "payment_id": "P001007",
+   "hire_id": "H000253",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-22T10:15:00Z",
+   "updated_at": "2026-07-22T10:15:00Z"
+  },
+  {
+   "payment_id": "P001015",
+   "hire_id": "H000684",
+   "kind": "refund",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-22T11:08:00Z",
+   "updated_at": "2026-07-22T11:08:00Z"
+  },
+  {
+   "payment_id": "P001025",
+   "hire_id": "H000872",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-22T11:11:00Z",
+   "updated_at": "2026-07-22T11:11:00Z"
+  },
+  {
+   "payment_id": "P001049",
+   "hire_id": "H000896",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-22T11:14:00Z",
+   "updated_at": "2026-07-22T11:14:00Z"
+  },
+  {
+   "payment_id": "P001026",
+   "hire_id": "H000873",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-22T11:16:00Z",
+   "updated_at": "2026-07-22T11:16:00Z"
+  },
+  {
+   "payment_id": "P001020",
+   "hire_id": "H000867",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-22T11:30:00Z",
+   "updated_at": "2026-07-22T11:30:00Z"
+  },
+  {
+   "payment_id": "P001010",
+   "hire_id": "H000565",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-22T11:39:00Z",
+   "updated_at": "2026-07-22T11:39:00Z"
+  },
+  {
+   "payment_id": "P001060",
+   "hire_id": "H000906",
+   "kind": "payment",
+   "amount": 637200,
+   "status": "settled",
+   "paid_at": "2026-07-22T12:05:00Z",
+   "updated_at": "2026-07-22T12:05:00Z"
+  },
+  {
+   "payment_id": "P001041",
+   "hire_id": "H000888",
+   "kind": "payment",
+   "amount": 2312800,
+   "status": "settled",
+   "paid_at": "2026-07-22T12:30:00Z",
+   "updated_at": "2026-07-22T12:30:00Z"
+  },
+  {
+   "payment_id": "P001024",
+   "hire_id": "H000871",
+   "kind": "payment",
+   "amount": 1298000,
+   "status": "settled",
+   "paid_at": "2026-07-22T12:39:00Z",
+   "updated_at": "2026-07-22T12:39:00Z"
+  },
+  {
+   "payment_id": "P001053",
+   "hire_id": "H000900",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-22T12:48:00Z",
+   "updated_at": "2026-07-22T12:48:00Z"
+  },
+  {
+   "payment_id": "P001050",
+   "hire_id": "H000897",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-22T13:10:00Z",
+   "updated_at": "2026-07-22T13:10:00Z"
+  },
+  {
+   "payment_id": "P001027",
+   "hire_id": "H000874",
+   "kind": "payment",
+   "amount": 413000,
+   "status": "settled",
+   "paid_at": "2026-07-22T13:21:00Z",
+   "updated_at": "2026-07-22T13:21:00Z"
+  },
+  {
+   "payment_id": "P001022",
+   "hire_id": "H000869",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-22T13:25:00Z",
+   "updated_at": "2026-07-22T13:25:00Z"
+  },
+  {
+   "payment_id": "P001085",
+   "hire_id": "H000922",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-23T02:43:00Z",
+   "updated_at": "2026-07-23T02:43:00Z"
+  },
+  {
+   "payment_id": "P001073",
+   "hire_id": "H000910",
+   "kind": "payment",
+   "amount": 236000,
+   "status": "settled",
+   "paid_at": "2026-07-23T03:00:00Z",
+   "updated_at": "2026-07-23T03:00:00Z"
+  },
+  {
+   "payment_id": "P001102",
+   "hire_id": "H000938",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-23T03:14:00Z",
+   "updated_at": "2026-07-23T03:14:00Z"
+  },
+  {
+   "payment_id": "P001094",
+   "hire_id": "H000931",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-23T04:11:00Z",
+   "updated_at": "2026-07-23T04:11:00Z"
+  },
+  {
+   "payment_id": "P001095",
+   "hire_id": "H000932",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-23T04:20:00Z",
+   "updated_at": "2026-07-23T04:20:00Z"
+  },
+  {
+   "payment_id": "P001082",
+   "hire_id": "H000919",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-23T04:56:00Z",
+   "updated_at": "2026-07-23T04:56:00Z"
+  },
+  {
+   "payment_id": "P001113",
+   "hire_id": "H000949",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-23T05:02:00Z",
+   "updated_at": "2026-07-23T05:02:00Z"
+  },
+  {
+   "payment_id": "P001078",
+   "hire_id": "H000915",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-23T05:57:00Z",
+   "updated_at": "2026-07-23T05:57:00Z"
+  },
+  {
+   "payment_id": "P001111",
+   "hire_id": "H000947",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-23T05:57:00Z",
+   "updated_at": "2026-07-23T05:57:00Z"
+  },
+  {
+   "payment_id": "P001069",
+   "hire_id": "H000789",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-23T05:59:00Z",
+   "updated_at": "2026-07-23T05:59:00Z"
+  },
+  {
+   "payment_id": "P001096",
+   "hire_id": "H000933",
+   "kind": "payment",
+   "amount": 1486800,
+   "status": "settled",
+   "paid_at": "2026-07-23T06:01:00Z",
+   "updated_at": "2026-07-23T06:01:00Z"
+  },
+  {
+   "payment_id": "P001099",
+   "hire_id": "H000936",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-23T06:04:00Z",
+   "updated_at": "2026-07-23T06:04:00Z"
+  },
+  {
+   "payment_id": "P001061",
+   "hire_id": "H000276",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-23T06:30:00Z",
+   "updated_at": "2026-07-23T06:30:00Z"
+  },
+  {
+   "payment_id": "P001110",
+   "hire_id": "H000946",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-23T06:31:00Z",
+   "updated_at": "2026-07-23T06:31:00Z"
+  },
+  {
+   "payment_id": "P001112",
+   "hire_id": "H000948",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-23T06:38:00Z",
+   "updated_at": "2026-07-23T06:38:00Z"
+  },
+  {
+   "payment_id": "P001097",
+   "hire_id": "H000934",
+   "kind": "payment",
+   "amount": 236000,
+   "status": "settled",
+   "paid_at": "2026-07-23T06:40:00Z",
+   "updated_at": "2026-07-23T06:40:00Z"
+  },
+  {
+   "payment_id": "P001065",
+   "hire_id": "H000623",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-23T06:53:00Z",
+   "updated_at": "2026-07-23T06:53:00Z"
+  },
+  {
+   "payment_id": "P001105",
+   "hire_id": "H000941",
+   "kind": "payment",
+   "amount": 519200,
+   "status": "settled",
+   "paid_at": "2026-07-23T07:09:00Z",
+   "updated_at": "2026-07-23T07:09:00Z"
+  },
+  {
+   "payment_id": "P001106",
+   "hire_id": "H000942",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-23T07:25:00Z",
+   "updated_at": "2026-07-23T07:25:00Z"
+  },
+  {
+   "payment_id": "P001076",
+   "hire_id": "H000913",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-23T07:27:00Z",
+   "updated_at": "2026-07-23T07:27:00Z"
+  },
+  {
+   "payment_id": "P001089",
+   "hire_id": "H000926",
+   "kind": "payment",
+   "amount": 637200,
+   "status": "settled",
+   "paid_at": "2026-07-23T07:31:00Z",
+   "updated_at": "2026-07-23T07:31:00Z"
+  },
+  {
+   "payment_id": "P001081",
+   "hire_id": "H000918",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-23T08:28:00Z",
+   "updated_at": "2026-07-23T08:28:00Z"
+  },
+  {
+   "payment_id": "P001084",
+   "hire_id": "H000921",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-23T08:40:00Z",
+   "updated_at": "2026-07-23T08:40:00Z"
+  },
+  {
+   "payment_id": "P001100",
+   "hire_id": "H000937",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-23T08:51:00Z",
+   "updated_at": "2026-07-23T08:51:00Z"
+  },
+  {
+   "payment_id": "P001103",
+   "hire_id": "H000939",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:00:00Z",
+   "updated_at": "2026-07-23T09:00:00Z"
+  },
+  {
+   "payment_id": "P001109",
+   "hire_id": "H000945",
+   "kind": "payment",
+   "amount": 236000,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:00:00Z",
+   "updated_at": "2026-07-23T09:00:00Z"
+  },
+  {
+   "payment_id": "P001071",
+   "hire_id": "H000908",
+   "kind": "payment",
+   "amount": 590000,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:08:00Z",
+   "updated_at": "2026-07-23T09:08:00Z"
+  },
+  {
+   "payment_id": "P001090",
+   "hire_id": "H000927",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:13:00Z",
+   "updated_at": "2026-07-23T09:13:00Z"
+  },
+  {
+   "payment_id": "P001108",
+   "hire_id": "H000944",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:26:00Z",
+   "updated_at": "2026-07-23T09:26:00Z"
+  },
+  {
+   "payment_id": "P001083",
+   "hire_id": "H000920",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:32:00Z",
+   "updated_at": "2026-07-23T09:32:00Z"
+  },
+  {
+   "payment_id": "P001101",
+   "hire_id": "H000937",
+   "kind": "refund",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:33:00Z",
+   "updated_at": "2026-07-23T09:33:00Z"
+  },
+  {
+   "payment_id": "P001062",
+   "hire_id": "H000290",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:44:00Z",
+   "updated_at": "2026-07-23T09:44:00Z"
+  },
+  {
+   "payment_id": "P001098",
+   "hire_id": "H000935",
+   "kind": "payment",
+   "amount": 1298000,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:49:00Z",
+   "updated_at": "2026-07-23T09:49:00Z"
+  },
+  {
+   "payment_id": "P001080",
+   "hire_id": "H000917",
+   "kind": "payment",
+   "amount": 649000,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:58:00Z",
+   "updated_at": "2026-07-23T09:58:00Z"
+  },
+  {
+   "payment_id": "P001072",
+   "hire_id": "H000909",
+   "kind": "payment",
+   "amount": 289100,
+   "status": "settled",
+   "paid_at": "2026-07-23T09:59:00Z",
+   "updated_at": "2026-07-23T09:59:00Z"
+  },
+  {
+   "payment_id": "P001067",
+   "hire_id": "H000740",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-23T10:08:00Z",
+   "updated_at": "2026-07-23T10:08:00Z"
+  },
+  {
+   "payment_id": "P001086",
+   "hire_id": "H000923",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-23T10:17:00Z",
+   "updated_at": "2026-07-23T10:17:00Z"
+  },
+  {
+   "payment_id": "P001063",
+   "hire_id": "H000570",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-23T10:18:00Z",
+   "updated_at": "2026-07-23T10:18:00Z"
+  },
+  {
+   "payment_id": "P001092",
+   "hire_id": "H000929",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-23T10:35:00Z",
+   "updated_at": "2026-07-23T10:35:00Z"
+  },
+  {
+   "payment_id": "P001074",
+   "hire_id": "H000911",
+   "kind": "payment",
+   "amount": 660800,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:06:00Z",
+   "updated_at": "2026-07-23T11:06:00Z"
+  },
+  {
+   "payment_id": "P001070",
+   "hire_id": "H000907",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:13:00Z",
+   "updated_at": "2026-07-23T11:13:00Z"
+  },
+  {
+   "payment_id": "P001079",
+   "hire_id": "H000916",
+   "kind": "payment",
+   "amount": 318600,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:13:00Z",
+   "updated_at": "2026-07-23T11:13:00Z"
+  },
+  {
+   "payment_id": "P001075",
+   "hire_id": "H000912",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:32:00Z",
+   "updated_at": "2026-07-23T11:32:00Z"
+  },
+  {
+   "payment_id": "P001068",
+   "hire_id": "H000767",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:40:00Z",
+   "updated_at": "2026-07-23T11:40:00Z"
+  },
+  {
+   "payment_id": "P001066",
+   "hire_id": "H000719",
+   "kind": "refund",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:45:00Z",
+   "updated_at": "2026-07-23T11:45:00Z"
+  },
+  {
+   "payment_id": "P001091",
+   "hire_id": "H000928",
+   "kind": "payment",
+   "amount": 908600,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:50:00Z",
+   "updated_at": "2026-07-23T11:50:00Z"
+  },
+  {
+   "payment_id": "P001104",
+   "hire_id": "H000940",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:51:00Z",
+   "updated_at": "2026-07-23T11:51:00Z"
+  },
+  {
+   "payment_id": "P001107",
+   "hire_id": "H000943",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-23T11:55:00Z",
+   "updated_at": "2026-07-23T11:55:00Z"
+  },
+  {
+   "payment_id": "P001093",
+   "hire_id": "H000930",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-23T12:04:00Z",
+   "updated_at": "2026-07-23T12:04:00Z"
+  },
+  {
+   "payment_id": "P001077",
+   "hire_id": "H000914",
+   "kind": "payment",
+   "amount": 1652000,
+   "status": "settled",
+   "paid_at": "2026-07-23T12:13:00Z",
+   "updated_at": "2026-07-23T12:13:00Z"
+  },
+  {
+   "payment_id": "P001114",
+   "hire_id": "H000950",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-23T12:23:00Z",
+   "updated_at": "2026-07-23T12:23:00Z"
+  },
+  {
+   "payment_id": "P001064",
+   "hire_id": "H000614",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-23T12:25:00Z",
+   "updated_at": "2026-07-23T12:25:00Z"
+  },
+  {
+   "payment_id": "P001088",
+   "hire_id": "H000925",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-23T12:41:00Z",
+   "updated_at": "2026-07-23T12:41:00Z"
+  },
+  {
+   "payment_id": "P001087",
+   "hire_id": "H000924",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-23T13:22:00Z",
+   "updated_at": "2026-07-23T13:22:00Z"
+  },
+  {
+   "payment_id": "P001134",
+   "hire_id": "H000959",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-24T03:06:00Z",
+   "updated_at": "2026-07-24T03:06:00Z"
+  },
+  {
+   "payment_id": "P001129",
+   "hire_id": "H000954",
+   "kind": "payment",
+   "amount": 424800,
+   "status": "settled",
+   "paid_at": "2026-07-24T03:15:00Z",
+   "updated_at": "2026-07-24T03:15:00Z"
+  },
+  {
+   "payment_id": "P001147",
+   "hire_id": "H000972",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-24T03:25:00Z",
+   "updated_at": "2026-07-24T03:25:00Z"
+  },
+  {
+   "payment_id": "P001141",
+   "hire_id": "H000966",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-24T03:27:00Z",
+   "updated_at": "2026-07-24T03:27:00Z"
+  },
+  {
+   "payment_id": "P001143",
+   "hire_id": "H000968",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-24T03:44:00Z",
+   "updated_at": "2026-07-24T03:44:00Z"
+  },
+  {
+   "payment_id": "P001133",
+   "hire_id": "H000958",
+   "kind": "payment",
+   "amount": 2312800,
+   "status": "settled",
+   "paid_at": "2026-07-24T03:46:00Z",
+   "updated_at": "2026-07-24T03:46:00Z"
+  },
+  {
+   "payment_id": "P001124",
+   "hire_id": "H000841",
+   "kind": "refund",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-24T03:50:00Z",
+   "updated_at": "2026-07-24T03:50:00Z"
+  },
+  {
+   "payment_id": "P001161",
+   "hire_id": "H000985",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-24T04:04:00Z",
+   "updated_at": "2026-07-24T04:04:00Z"
+  },
+  {
+   "payment_id": "P001158",
+   "hire_id": "H000982",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-24T04:15:00Z",
+   "updated_at": "2026-07-24T04:15:00Z"
+  },
+  {
+   "payment_id": "P001125",
+   "hire_id": "H000869",
+   "kind": "refund",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-24T04:26:00Z",
+   "updated_at": "2026-07-24T04:26:00Z"
+  },
+  {
+   "payment_id": "P001126",
+   "hire_id": "H000951",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-24T04:29:00Z",
+   "updated_at": "2026-07-24T04:29:00Z"
+  },
+  {
+   "payment_id": "P001164",
+   "hire_id": "H000988",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-24T04:33:00Z",
+   "updated_at": "2026-07-24T04:33:00Z"
+  },
+  {
+   "payment_id": "P001132",
+   "hire_id": "H000957",
+   "kind": "payment",
+   "amount": 354000,
+   "status": "settled",
+   "paid_at": "2026-07-24T04:52:00Z",
+   "updated_at": "2026-07-24T04:52:00Z"
+  },
+  {
+   "payment_id": "P001148",
+   "hire_id": "H000973",
+   "kind": "payment",
+   "amount": 1156400,
+   "status": "settled",
+   "paid_at": "2026-07-24T04:57:00Z",
+   "updated_at": "2026-07-24T04:57:00Z"
+  },
+  {
+   "payment_id": "P001167",
+   "hire_id": "H000991",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-24T05:09:00Z",
+   "updated_at": "2026-07-24T05:09:00Z"
+  },
+  {
+   "payment_id": "P001154",
+   "hire_id": "H000978",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-24T05:38:00Z",
+   "updated_at": "2026-07-24T05:38:00Z"
+  },
+  {
+   "payment_id": "P001171",
+   "hire_id": "H000995",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-24T06:01:00Z",
+   "updated_at": "2026-07-24T06:01:00Z"
+  },
+  {
+   "payment_id": "P001172",
+   "hire_id": "H000996",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-24T06:01:00Z",
+   "updated_at": "2026-07-24T06:01:00Z"
+  },
+  {
+   "payment_id": "P001162",
+   "hire_id": "H000986",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-24T06:07:00Z",
+   "updated_at": "2026-07-24T06:07:00Z"
+  },
+  {
+   "payment_id": "P001137",
+   "hire_id": "H000962",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-24T06:37:00Z",
+   "updated_at": "2026-07-24T06:37:00Z"
+  },
+  {
+   "payment_id": "P001155",
+   "hire_id": "H000979",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-24T06:46:00Z",
+   "updated_at": "2026-07-24T06:46:00Z"
+  },
+  {
+   "payment_id": "P001165",
+   "hire_id": "H000989",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-24T07:11:00Z",
+   "updated_at": "2026-07-24T07:11:00Z"
+  },
+  {
+   "payment_id": "P001144",
+   "hire_id": "H000969",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-24T07:20:00Z",
+   "updated_at": "2026-07-24T07:20:00Z"
+  },
+  {
+   "payment_id": "P001146",
+   "hire_id": "H000971",
+   "kind": "payment",
+   "amount": 991200,
+   "status": "settled",
+   "paid_at": "2026-07-24T07:36:00Z",
+   "updated_at": "2026-07-24T07:36:00Z"
+  },
+  {
+   "payment_id": "P001117",
+   "hire_id": "H000627",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-24T08:23:00Z",
+   "updated_at": "2026-07-24T08:23:00Z"
+  },
+  {
+   "payment_id": "P001170",
+   "hire_id": "H000994",
+   "kind": "payment",
+   "amount": 1062000,
+   "status": "settled",
+   "paid_at": "2026-07-24T08:28:00Z",
+   "updated_at": "2026-07-24T08:28:00Z"
+  },
+  {
+   "payment_id": "P001127",
+   "hire_id": "H000952",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-24T08:30:00Z",
+   "updated_at": "2026-07-24T08:30:00Z"
+  },
+  {
+   "payment_id": "P001130",
+   "hire_id": "H000955",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-24T08:32:00Z",
+   "updated_at": "2026-07-24T08:32:00Z"
+  },
+  {
+   "payment_id": "P001119",
+   "hire_id": "H000710",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-24T08:44:00Z",
+   "updated_at": "2026-07-24T08:44:00Z"
+  },
+  {
+   "payment_id": "P001156",
+   "hire_id": "H000980",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-24T09:04:00Z",
+   "updated_at": "2026-07-24T09:04:00Z"
+  },
+  {
+   "payment_id": "P001140",
+   "hire_id": "H000965",
+   "kind": "payment",
+   "amount": 637200,
+   "status": "settled",
+   "paid_at": "2026-07-24T09:24:00Z",
+   "updated_at": "2026-07-24T09:24:00Z"
+  },
+  {
+   "payment_id": "P001115",
+   "hire_id": "H000478",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-24T09:30:00Z",
+   "updated_at": "2026-07-24T09:30:00Z"
+  },
+  {
+   "payment_id": "P001153",
+   "hire_id": "H000977",
+   "kind": "payment",
+   "amount": 649000,
+   "status": "settled",
+   "paid_at": "2026-07-24T09:50:00Z",
+   "updated_at": "2026-07-24T09:50:00Z"
+  },
+  {
+   "payment_id": "P001160",
+   "hire_id": "H000984",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-24T10:09:00Z",
+   "updated_at": "2026-07-24T10:09:00Z"
+  },
+  {
+   "payment_id": "P001139",
+   "hire_id": "H000964",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-24T10:14:00Z",
+   "updated_at": "2026-07-24T10:14:00Z"
+  },
+  {
+   "payment_id": "P001135",
+   "hire_id": "H000960",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-24T10:16:00Z",
+   "updated_at": "2026-07-24T10:16:00Z"
+  },
+  {
+   "payment_id": "P001145",
+   "hire_id": "H000970",
+   "kind": "payment",
+   "amount": 826000,
+   "status": "settled",
+   "paid_at": "2026-07-24T10:19:00Z",
+   "updated_at": "2026-07-24T10:19:00Z"
+  },
+  {
+   "payment_id": "P001150",
+   "hire_id": "H000975",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-24T10:42:00Z",
+   "updated_at": "2026-07-24T10:42:00Z"
+  },
+  {
+   "payment_id": "P001122",
+   "hire_id": "H000812",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-24T10:58:00Z",
+   "updated_at": "2026-07-24T10:58:00Z"
+  },
+  {
+   "payment_id": "P001163",
+   "hire_id": "H000987",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-24T11:04:00Z",
+   "updated_at": "2026-07-24T11:04:00Z"
+  },
+  {
+   "payment_id": "P001151",
+   "hire_id": "H000975",
+   "kind": "refund",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-24T11:19:00Z",
+   "updated_at": "2026-07-24T11:19:00Z"
+  },
+  {
+   "payment_id": "P001128",
+   "hire_id": "H000953",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-24T11:22:00Z",
+   "updated_at": "2026-07-24T11:22:00Z"
+  },
+  {
+   "payment_id": "P001152",
+   "hire_id": "H000976",
+   "kind": "payment",
+   "amount": 531000,
+   "status": "settled",
+   "paid_at": "2026-07-24T11:53:00Z",
+   "updated_at": "2026-07-24T11:53:00Z"
+  },
+  {
+   "payment_id": "P001166",
+   "hire_id": "H000990",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-24T11:53:00Z",
+   "updated_at": "2026-07-24T11:53:00Z"
+  },
+  {
+   "payment_id": "P001142",
+   "hire_id": "H000967",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-24T11:55:00Z",
+   "updated_at": "2026-07-24T11:55:00Z"
+  },
+  {
+   "payment_id": "P001123",
+   "hire_id": "H000818",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-24T11:59:00Z",
+   "updated_at": "2026-07-24T11:59:00Z"
+  },
+  {
+   "payment_id": "P001118",
+   "hire_id": "H000682",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:00:00Z",
+   "updated_at": "2026-07-24T12:00:00Z"
+  },
+  {
+   "payment_id": "P001173",
+   "hire_id": "H000997",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:09:00Z",
+   "updated_at": "2026-07-24T12:09:00Z"
+  },
+  {
+   "payment_id": "P001120",
+   "hire_id": "H000762",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:12:00Z",
+   "updated_at": "2026-07-24T12:12:00Z"
+  },
+  {
+   "payment_id": "P001169",
+   "hire_id": "H000993",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:17:00Z",
+   "updated_at": "2026-07-24T12:17:00Z"
+  },
+  {
+   "payment_id": "P001136",
+   "hire_id": "H000961",
+   "kind": "payment",
+   "amount": 1652000,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:20:00Z",
+   "updated_at": "2026-07-24T12:20:00Z"
+  },
+  {
+   "payment_id": "P001168",
+   "hire_id": "H000992",
+   "kind": "payment",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:22:00Z",
+   "updated_at": "2026-07-24T12:22:00Z"
+  },
+  {
+   "payment_id": "P001138",
+   "hire_id": "H000963",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:34:00Z",
+   "updated_at": "2026-07-24T12:34:00Z"
+  },
+  {
+   "payment_id": "P001157",
+   "hire_id": "H000981",
+   "kind": "payment",
+   "amount": 2312800,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:51:00Z",
+   "updated_at": "2026-07-24T12:51:00Z"
+  },
+  {
+   "payment_id": "P001149",
+   "hire_id": "H000974",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-24T12:55:00Z",
+   "updated_at": "2026-07-24T12:55:00Z"
+  },
+  {
+   "payment_id": "P001121",
+   "hire_id": "H000807",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-24T13:01:00Z",
+   "updated_at": "2026-07-24T13:01:00Z"
+  },
+  {
+   "payment_id": "P001159",
+   "hire_id": "H000983",
+   "kind": "payment",
+   "amount": 389400,
+   "status": "settled",
+   "paid_at": "2026-07-24T13:01:00Z",
+   "updated_at": "2026-07-24T13:01:00Z"
+  },
+  {
+   "payment_id": "P001131",
+   "hire_id": "H000956",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-24T13:05:00Z",
+   "updated_at": "2026-07-24T13:05:00Z"
+  },
+  {
+   "payment_id": "P001116",
+   "hire_id": "H000501",
+   "kind": "payment",
+   "amount": 41300,
+   "status": "settled",
+   "paid_at": "2026-07-24T13:08:00Z",
+   "updated_at": "2026-07-24T13:08:00Z"
+  },
+  {
+   "payment_id": "P001217",
+   "hire_id": "H001028",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-25T02:47:00Z",
+   "updated_at": "2026-07-25T02:47:00Z"
+  },
+  {
+   "payment_id": "P001215",
+   "hire_id": "H001026",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-25T03:12:00Z",
+   "updated_at": "2026-07-25T03:12:00Z"
+  },
+  {
+   "payment_id": "P001218",
+   "hire_id": "H001028",
+   "kind": "refund",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-25T03:17:00Z",
+   "updated_at": "2026-07-25T03:17:00Z"
+  },
+  {
+   "payment_id": "P001180",
+   "hire_id": "H000797",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-25T03:46:00Z",
+   "updated_at": "2026-07-25T03:46:00Z"
+  },
+  {
+   "payment_id": "P001201",
+   "hire_id": "H001010",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-25T03:56:00Z",
+   "updated_at": "2026-07-25T03:56:00Z"
+  },
+  {
+   "payment_id": "P001228",
+   "hire_id": "H001038",
+   "kind": "payment",
+   "amount": 578200,
+   "status": "settled",
+   "paid_at": "2026-07-25T03:59:00Z",
+   "updated_at": "2026-07-25T03:59:00Z"
+  },
+  {
+   "payment_id": "P001179",
+   "hire_id": "H000732",
+   "kind": "payment",
+   "amount": 118000,
+   "status": "settled",
+   "paid_at": "2026-07-25T04:25:00Z",
+   "updated_at": "2026-07-25T04:25:00Z"
+  },
+  {
+   "payment_id": "P001202",
+   "hire_id": "H001011",
+   "kind": "payment",
+   "amount": 743400,
+   "status": "settled",
+   "paid_at": "2026-07-25T04:41:00Z",
+   "updated_at": "2026-07-25T04:41:00Z"
+  },
+  {
+   "payment_id": "P001181",
+   "hire_id": "H000800",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-25T05:38:00Z",
+   "updated_at": "2026-07-25T05:38:00Z"
+  },
+  {
+   "payment_id": "P001187",
+   "hire_id": "H000929",
+   "kind": "refund",
+   "amount": 165200,
+   "status": "settled",
+   "paid_at": "2026-07-25T05:43:00Z",
+   "updated_at": "2026-07-25T05:43:00Z"
+  },
+  {
+   "payment_id": "P001194",
+   "hire_id": "H001003",
+   "kind": "payment",
+   "amount": 743400,
+   "status": "settled",
+   "paid_at": "2026-07-25T05:56:00Z",
+   "updated_at": "2026-07-25T05:56:00Z"
+  },
+  {
+   "payment_id": "P001210",
+   "hire_id": "H001020",
+   "kind": "payment",
+   "amount": 247800,
+   "status": "settled",
+   "paid_at": "2026-07-25T06:16:00Z",
+   "updated_at": "2026-07-25T06:16:00Z"
+  },
+  {
+   "payment_id": "P001200",
+   "hire_id": "H001009",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-25T06:53:00Z",
+   "updated_at": "2026-07-25T06:53:00Z"
+  },
+  {
+   "payment_id": "P001224",
+   "hire_id": "H001034",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-25T06:53:00Z",
+   "updated_at": "2026-07-25T06:53:00Z"
+  },
+  {
+   "payment_id": "P001184",
+   "hire_id": "H000918",
+   "kind": "payment",
+   "amount": 129800,
+   "status": "settled",
+   "paid_at": "2026-07-25T06:54:00Z",
+   "updated_at": "2026-07-25T06:54:00Z"
+  },
+  {
+   "payment_id": "P001204",
+   "hire_id": "H001013",
+   "kind": "payment",
+   "amount": 82600,
+   "status": "settled",
+   "paid_at": "2026-07-25T06:55:00Z",
+   "updated_at": "2026-07-25T06:55:00Z"
+  },
+  {
+   "payment_id": "P001222",
+   "hire_id": "H001032",
+   "kind": "payment",
+   "amount": 354000,
+   "status": "settled",
+   "paid_at": "2026-07-25T07:10:00Z",
+   "updated_at": "2026-07-25T07:10:00Z"
+  },
+  {
+   "payment_id": "P001214",
+   "hire_id": "H001025",
+   "kind": "payment",
+   "amount": 123900,
+   "status": "settled",
+   "paid_at": "2026-07-25T07:11:00Z",
+   "updated_at": "2026-07-25T07:11:00Z"
+  },
+  {
+   "payment_id": "P001216",
+   "hire_id": "H001027",
+   "kind": "payment",
+   "amount": 495600,
+   "status": "settled",
+   "paid_at": "2026-07-25T07:13:00Z",
+   "updated_at": "2026-07-25T07:13:00Z"
+  },
+  {
+   "payment_id": "P001220",
+   "hire_id": "H001030",
+   "kind": "payment",
+   "amount": 259600,
+   "status": "settled",
+   "paid_at": "2026-07-25T07:15:00Z",
+   "updated_at": "2026-07-25T07:15:00Z"
+  },
+  {
+   "payment_id": "P001176",
+   "hire_id": "H000638",
+   "kind": "payment",
+   "amount": 236000,
+   "status": "settled",
+   "paid_at": "2026-07-25T07:19:00Z",
+   "updated_at": "2026-07-25T07:19:00Z"
+  },
+  {
+   "payment_id": "P001196",
+   "hire_id": "H001005",
+   "kind": "payment",
+   "amount": 59000,
+   "status": "settled",
+   "paid_at": "2026-07-25T08:03:00Z",
+   "updated_at": "2026-07-25T08:03:00Z"
+  },
+  {
+   "payment_id": "P001208",
+   "hire_id": "H001017",
+   "kind": "payment",
+   "amount": 212400,
+   "status": "settled",
+   "paid_at": "2026-07-25T08:10:00Z",
+   "updated_at": "2026-07-25T08:10:00Z"
+  },
+  {
+   "payment_id": "P001205",
+   "hire_id": "H001014",
+   "kind": "payment",
+   "amount": 177000,
+   "status": "settled",
+   "paid_at": "2026-07-25T08:17:00Z",
+   "updated_at": "2026-07-25T08:17:00Z"
+  },
+  {
+   "payment_id": "P001178",
+   "hire_id": "H000696",
+   "kind": "payment",
+   "amount": 106200,
+   "status": "settled",
+   "paid_at": "2026-07-25T08:29:00Z",
+   "updated_at": "2026-07-25T08:29:00Z"
+  },
+  {
+   "payment_id": "P001182",
+   "hire_id": "H000822",
+   "kind": "payment",
+   "amount": 330400,
+   "status": "settled",
+   "paid_at": "2026-07-25T08:41:00Z",
+   "updated_at": "2026-07-25T08:41:00Z"
+  }
+ ]
+}
