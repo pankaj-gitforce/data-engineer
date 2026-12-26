@@ -6,7 +6,7 @@ Bluewrench is invented, and so is all the data. There is no single right answer.
 
 ## What you're given
 
-The starter files have July 2026. August and September come with part 2.
+The starter files are what the client sent for July 2026, as each system exports it. August and September come with part 2.
 
 | Folder in `starter/landing/` | What it is |
 | --- | --- |
