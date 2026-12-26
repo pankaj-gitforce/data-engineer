@@ -21,7 +21,7 @@ The starter files have July 2026. August and September come with part 2.
 
 1. How much hire income did each branch make each month, and does it agree with finance?
 2. Which tools sit idle? The client will pay to move ten tools between branches. Which ten, from where to where, and what would make you wrong?
-3. Which tools are overdue right now, and what is still unpaid?
+3. Which tools are overdue, and what is still unpaid? Answer as of the end of 30 September 2026, India time.
 
 The branch staff also need to check in the app, in well under a second, whether a tool is free for given dates. Two people must never hire out the same tool for the same day.
 
